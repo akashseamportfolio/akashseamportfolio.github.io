@@ -1,14 +1,14 @@
 {
   "version": 2,
   "source": "clickup",
-  "updatedAt": "2026-11-30T13:26:45+00:00",
+  "updatedAt": "2026-12-14T05:39:02+00:00",
   "overall": {
-    "done": 20,
+    "done": 21,
     "total": 444
   },
   "stages": {
     "Greybox": {
-      "done": 20,
+      "done": 21,
       "total": 89
     },
     "Pitch": {
